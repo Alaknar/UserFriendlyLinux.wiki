@@ -1,5 +1,3 @@
-# Secondary SSD not mounting on startup
-
 In Terminal run:
 
 `lsblk -o PATH,LABEL,SIZE,RO,TYPE,MOUNTPOINT,UUID,MODEL`

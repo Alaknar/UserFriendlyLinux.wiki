@@ -18,6 +18,8 @@ Ctrl+X -> Y to save and exit.
 
 Run `sudo update-grub`.
 
+***
+
 # Bluetooth drivers loading slowly
 
 Bluetooth devices taking a couple of seconds after logging in to start working.
